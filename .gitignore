@@ -1,9 +1,12 @@
-src/test/
-src/main/webapp/files/
-src/main/webapp/images/
-src/main/webapp/swf/
-target/
-*.bat
-.classpath
-.project
-.settings/
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+
+# 部署证书与私钥（deploy/ 含 key.pem 私钥，切勿提交）
+deploy/
+*.log
+
+# 系统
+.DS_Store
